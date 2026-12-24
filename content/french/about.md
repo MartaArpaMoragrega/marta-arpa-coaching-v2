@@ -8,13 +8,17 @@ layout: "about"
 about:
   title: "À propos de moi"
   content: |
-    Avec plus de 18 ans d'expérience en conseil, gestion de projets et coaching, j'ai eu l'opportunité d'accompagner des personnes et des équipes dans des processus de transformation profonde au sein de grandes entreprises, de startups et d'environnements en constante évolution. Avec le temps, j'ai appris quelque chose qui guide aujourd'hui tout ce que je fais : la transformation réelle ne se produit pas uniquement dans les processus ou les stratégies, mais dans les personnes et dans la façon dont elles vivent le changement.
+    Après plus de 18 ans de travail dans le conseil, la direction d'équipes et les programmes internationaux de transformation, une même question continue d'éveiller ma curiosité : qu'est-ce qui rend les personnes et les organisations réellement capables de changer ?
 
-    Je suis animée par une passion genuïne pour le développement humain et organisationnel. J'aime créer des espaces où les nouvelles idées, la collaboration et l'apprentissage continu deviennent quelque chose de naturel, et non des initiatives isolées. Après toutes ces années, j'ai décidé de faire un pas plus intentionnel : porter cette passion à un niveau plus personnel et indépendant, où je peux apporter tout ce que j'ai appris et, en même temps, continuer à explorer de nouvelles façons d'accompagner les personnes et les organisations dans leurs propres processus d'évolution.
+    Mon parcours m'a permis d'explorer cette question sous différents angles : la stratégie d'entreprise, l'excellence opérationnelle, la technologie, la transformation RH et, plus récemment, le coaching exécutif. Loin de les percevoir comme des disciplines indépendantes, je trouve dans leur confluence une manière particulièrement intéressante de comprendre les organisations.
 
-    Ce qui m'inspire vraiment, ce n'est pas « respecter ce qui est établi », mais créer, transformer et accompagner les personnes pour qu'elles découvrent de quoi elles sont capables lorsqu'elles changent leur façon de penser et passent à l'action. Je crois profondément au potentiel des personnes. Un potentiel qui se débloque lorsqu'il y a un changement de mentalité et se traduit en action délibérée, cohérente et soutenue dans le temps.
+    Le développement humain et organisationnel me passionne, mais j'aime aussi analyser des problèmes complexes, remettre en question les modèles établis, concevoir de nouvelles façons de travailler et transformer des idées en actions concrètes.
 
-    C'est la base de mon travail : unir expérience, clarté et empathie pour accompagner des transformations qui soient réelles, humaines et durables.
+    Je m'intéresse à la façon dont la culture conditionne nos décisions, dont le leadership peut élargir ou limiter le potentiel des équipes, et dont la technologie et l'intelligence artificielle nous invitent à repenser les structures, les compétences et notre propre relation au travail.
+
+    Je crois profondément au potentiel des personnes. Un potentiel qui se débloque lorsqu'un changement de mentalité se traduit en action délibérée, cohérente et soutenue dans le temps.
+
+    C'est ainsi que je conçois mon travail : unir expérience, pensée critique, clarté et empathie pour accompagner des transformations qui soient réelles, humaines et durables.
   image: "images/about/profile-pic.png"
 
 philosophy:

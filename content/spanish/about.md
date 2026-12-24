@@ -8,13 +8,17 @@ layout: "about"
 about:
   title: "Acerca de mí"
   content: |
-    Con más de 18 años de experiencia en consultoría, dirección de proyectos y coaching, he tenido la oportunidad de acompañar a personas y equipos en procesos de transformación profunda dentro de grandes corporaciones, startups y entornos de cambio constante. Con el tiempo he aprendido algo que hoy guía todo lo que hago: la transformación real no ocurre solo en los procesos o en las estrategias, sino en las personas y en cómo viven el cambio.
+    Después de más de 18 años trabajando en consultoría, dirección de equipos y programas internacionales de transformación, sigo sintiendo curiosidad por una misma cuestión: qué hace que las personas y las organizaciones sean realmente capaces de cambiar.
 
-    Me mueve una pasión genuina por el desarrollo humano y organizacional. Disfruto creando espacios donde las ideas nuevas, la colaboración y el aprendizaje continuo se convierten en algo natural, no en iniciativas aisladas. Tras todos estos años, he decidido dar un paso más intencional: llevar esta pasión a un nivel más personal e independiente, donde pueda aportar todo lo aprendido y, al mismo tiempo, seguir explorando nuevas formas de acompañar a personas y organizaciones en sus propios procesos de evolución.
+    Mi trayectoria me ha permitido explorar esta cuestión desde diferentes perspectivas: la estrategia de negocio, la excelencia operacional, la tecnología, la transformación de RR. HH. y, más recientemente, el coaching ejecutivo. Lejos de percibirlas como disciplinas independientes, encuentro en su confluencia una manera especialmente interesante de entender las organizaciones.
 
-    Lo que realmente me inspira no es "cumplir con lo establecido", sino crear, transformar y acompañar a las personas para que descubran de lo que son capaces cuando cambian su forma de pensar y pasan a la acción. Creo profundamente en el potencial de las personas. Un potencial que se desbloquea cuando hay un cambio de mentalidad y se traduce en acción deliberada, coherente y sostenida en el tiempo.
+    Me apasiona el desarrollo humano y organizacional, pero también disfruto analizando problemas complejos, cuestionando modelos establecidos, diseñando nuevas formas de trabajar y convirtiendo ideas en acciones concretas.
 
-    Esa es la base de mi trabajo: unir experiencia, claridad y empatía para acompañar transformaciones que sean reales, humanas y sostenibles.
+    Me interesa cómo la cultura condiciona nuestras decisiones, cómo el liderazgo puede ampliar o limitar el potencial de los equipos y cómo la tecnología y la inteligencia artificial nos invitan a repensar las estructuras, las capacidades y nuestra propia relación con el trabajo.
+
+    Creo profundamente en el potencial de las personas. Un potencial que se desbloquea cuando un cambio de mentalidad se traduce en acción deliberada, coherente y sostenida en el tiempo.
+
+    Desde ahí entiendo mi trabajo: unir experiencia, pensamiento crítico, claridad y empatía para acompañar transformaciones que sean reales, humanas y sostenibles.
   image: "images/about/profile-pic.png"
 
 philosophy:
