@@ -8,13 +8,17 @@ layout: "about"
 about:
   title: "Sobre mi"
   content: |
-    Amb més de 18 anys d'experiència en consultoria, direcció de projectes i coaching, he tingut l'oportunitat d'acompanyar persones i equips en processos de transformació profunda dins de grans corporacions, startups i entorns de canvi constant. Amb el temps he après quelcom que avui guia tot el que faig: la transformació real no ocorre només en els processos o en les estratègies, sinó en les persones i en com viuen el canvi.
+    Després de més de 18 anys treballant en consultoria, direcció d'equips i programes internacionals de transformació, continuo sentint curiositat per una mateixa qüestió: què fa que les persones i les organitzacions siguin realment capaces de canviar.
 
-    Em mou una passió genuïna pel desenvolupament humà i organitzacional. Gaudeixo creant espais on les idees noves, la col·laboració i l'aprenentatge continu es converteixen en quelcom natural, no en iniciatives aïllades. Després de tots aquests anys, he decidit fer un pas més intencional: portar aquesta passió a un nivell més personal i independent, on pugui aportar tot el que he après i, alhora, continuar explorant noves formes d'acompanyar persones i organitzacions en els seus propis processos d'evolució.
+    La meva trajectòria m'ha permès explorar aquesta qüestió des de diferents perspectives: l'estratègia de negoci, l'excel·lència operacional, la tecnologia, la transformació de RH i, més recentment, el coaching executiu. Lluny de percebre-les com a disciplines independents, trobo en la seva confluència una manera especialment interessant d'entendre les organitzacions.
 
-    El que realment m'inspira no és "complir amb l'establert", sinó crear, transformar i acompanyar les persones perquè descobreixin de què són capaces quan canvien la seva forma de pensar i passen a l'acció. Crec profundament en el potencial de les persones. Un potencial que es desbloqueja quan hi ha un canvi de mentalitat i es tradueix en acció deliberada, coherent i sostinguda en el temps.
+    M'apassiona el desenvolupament humà i organitzacional, però també gaudeixo analitzant problemes complexos, qüestionant models establerts, dissenyant noves formes de treballar i convertint idees en accions concretes.
 
-    Aquesta és la base del meu treball: unir experiència, claredat i empatia per acompanyar transformacions que siguin reals, humanes i sostenibles.
+    M'interessa com la cultura condiciona les nostres decisions, com el lideratge pot ampliar o limitar el potencial dels equips i com la tecnologia i la intel·ligència artificial ens conviden a repensar les estructures, les capacitats i la nostra pròpia relació amb la feina.
+
+    Crec profundament en el potencial de les persones. Un potencial que es desbloqueja quan un canvi de mentalitat es tradueix en acció deliberada, coherent i sostinguda en el temps.
+
+    Des d'aquí entenc la meva feina: unir experiència, pensament crític, claredat i empatia per acompanyar transformacions que siguin reals, humanes i sostenibles.
   image: "images/about/profile-pic.png"
 
 philosophy:

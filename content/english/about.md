@@ -8,13 +8,17 @@ layout: "about"
 about:
   title: "About Me"
   content: |
-    With more than 18 years of experience in consulting, project management, and coaching, I have had the opportunity to accompany people and teams through profound transformation processes within large corporations, startups, and environments of constant change. Over time I have learned something that now guides everything I do: real transformation does not happen only in processes or strategies, but in people and in how they experience change.
+    After more than 18 years working in consulting, team leadership, and international transformation programs, I remain curious about the same question: what makes people and organizations truly capable of change.
 
-    I am driven by a genuine passion for human and organizational development. I enjoy creating spaces where new ideas, collaboration, and continuous learning become something natural, not isolated initiatives. After all these years, I have decided to take a more intentional step: to bring this passion to a more personal and independent level, where I can contribute everything I have learned and, at the same time, continue exploring new ways to accompany people and organizations in their own processes of evolution.
+    My career has allowed me to explore this question from different perspectives: business strategy, operational excellence, technology, HR transformation, and, more recently, executive coaching. Far from seeing them as separate disciplines, I find that the point where they meet offers an especially interesting way to understand organizations.
 
-    What truly inspires me is not "meeting established expectations," but creating, transforming, and accompanying people so they discover what they are capable of when they change the way they think and move into action. I deeply believe in the potential of people. A potential that is unlocked when there is a mindset shift and translates into deliberate, coherent, and sustained action over time.
+    I am passionate about human and organizational development, but I also enjoy analyzing complex problems, questioning established models, designing new ways of working, and turning ideas into concrete actions.
 
-    That is the foundation of my work: combining experience, clarity, and empathy to accompany transformations that are real, human, and sustainable.
+    I am interested in how culture shapes our decisions, how leadership can expand or limit the potential of teams, and how technology and artificial intelligence invite us to rethink structures, capabilities, and our own relationship with work.
+
+    I deeply believe in the potential of people. A potential that is unlocked when a mindset shift translates into deliberate, coherent, and sustained action over time.
+
+    That is how I understand my work: combining experience, critical thinking, clarity, and empathy to accompany transformations that are real, human, and sustainable.
   image: "images/about/profile-pic.png"
 
 philosophy:
